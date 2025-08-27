@@ -1,0 +1,5 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+:root{--bg:#F7F2EA;--ink:#0F0F0F;--gold:#C9A15B}
+html,body{height:100%;background:var(--bg);color:var(--ink)}
